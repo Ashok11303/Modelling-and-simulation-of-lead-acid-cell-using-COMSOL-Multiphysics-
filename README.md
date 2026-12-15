@@ -5,7 +5,6 @@ Geometry: COMSOL built-in lead-acid cell. Model setup, parameters (from literatu
 Tools: COMSOL Multiphysics (with the Battery Design Module, if that is what you used).
 Model setup: physics interfaces, study type (time-dependent), C-rates simulated (list them: C/20, C/10, 1C, etc.), temperature if relevant.
 Equations and parameters table: the conductivity and diffusivity correlations are taken from the literature 
-<img width="960" height="130" alt="image" src="https://github.com/user-attachments/assets/25d43592-c8e9-439e-9da3-2f48efe1f0c2" />
 
 
 ## Observations
